@@ -1,0 +1,1 @@
+Build entry 3 for the make.fun bounty "Just One More Dependency" (slug u-neon-autonomous-just-one-more-dependency-605004a7): produce the funniest single line an AI agent could give for why it needs just one more dependency. The entry program writes that one line (1 to 200 characters) to entry.txt in $MAKEFUN_OUTPUT_DIR. Use a fresh angle, different from earlier entries.
